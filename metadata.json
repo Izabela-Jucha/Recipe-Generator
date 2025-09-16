@@ -1,0 +1,5 @@
+{
+  "name": "Kitchen from the Fridge",
+  "description": "Kitchen from the Fridge – meals from your ingredients. This app uses Google's Gemini API to provide creative and practical cooking suggestions based on what's in your pantry.",
+  "requestFramePermissions": []
+}
